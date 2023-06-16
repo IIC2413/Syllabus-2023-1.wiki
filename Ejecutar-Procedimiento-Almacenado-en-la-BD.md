@@ -78,4 +78,4 @@ Una vez que ejecutamos esta celda, podemos ejecutar la funcion mediante lo sigiu
 
 Para el desarrollo del proyecto les designamos un servidor que ya tiene Postgres instalado, por lo que pueden correr los procedimientos ahí.
 
-Pueden ver una guía de como realizar esto [aquí](https://github.com/IIC2413/Syllabus-2023-1/wiki/Ejecutar-Procedimientos-Almacenados-en-la-BD)
+Pueden ver una guía de como realizar esto [aquí](https://github.com/IIC2413/Syllabus-2022-1/wiki/Ejecutar-Procedimientos-Almacenados-en-la-BD)
